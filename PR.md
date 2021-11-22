@@ -5,5 +5,5 @@
 ## Step 1 - 리팩터링(상품)
 * https://github.com/next-step/ddd-tactical-design/pull/35
 
-## Step 2 PR
-https://github.com/next-step/ddd-tactical-design/pull/48
+## Step 2 - 리팩터링(메뉴)
+* https://github.com/next-step/ddd-tactical-design/pull/48
